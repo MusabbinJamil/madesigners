@@ -1,0 +1,30 @@
+QA,
+- dashboard is unselected in side menu even though its the one i am on ✅
+- ROAS missing in dashboard ✅
+- clients page is not accessible ✅
+- capaigns page is not accessible ✅
+- bugs, hover card on graph is light even in dark mode
+- AI output is not according to guide 'Al Output display must show:
+Campaign title suggestion, 3 headline options, tone of voice guide
+Recommended channels with budget allocation percentages
+Key visual direction (description of hero image concept)
+Export as PDF button (use jsPDF or htm12canvas)'
+- date range picker not working
+
+- section 3 speed tests guide needed
+
+Additional things,
+- add a login page, on first session and utilize the JWT token backend also logout by selecting profile
+- add select options and add campaign button to brief builder
+- add "add client" and "add campaign" options to clients and capigns pages
+- allow user to change password in settings
+- create 2 more themes (one matrix style and one soft with pastel colour palet) which user can change from settings
+- add open ai integration so user can test using there own API key, this key should be in settings
+
+
+QA part 2
+- i should be able to deltet clients and campaigns from the 3 dots 
+- my AI breif builder should defaul to mack response if user didnt give API token
+- my clients and campaign data should be stored in database, not dissapear after i swtich tabs
+- breif builder also resets when i change tabs
+- backend service should generate data and updarte every hour

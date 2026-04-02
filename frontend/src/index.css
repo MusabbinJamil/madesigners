@@ -1,0 +1,230 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100;
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :root {
+    --tooltip-bg: #fff;
+    --tooltip-border: #e5e7eb;
+    --tooltip-text: #1f2937;
+  }
+
+  .dark {
+    --tooltip-bg: #1f2937;
+    --tooltip-border: #374151;
+    --tooltip-text: #f3f4f6;
+  }
+
+  /* ===== Matrix Theme ===== */
+  .matrix {
+    --tooltip-bg: #0d1a0d;
+    --tooltip-border: #003300;
+    --tooltip-text: #00ff41;
+  }
+
+  .matrix body,
+  .matrix {
+    background-color: #0a0a0a !important;
+    color: #00ff41 !important;
+  }
+
+  .matrix .bg-white,
+  .matrix .dark\:bg-gray-900 {
+    background-color: #0d1a0d !important;
+  }
+
+  .matrix .bg-gray-50,
+  .matrix .dark\:bg-gray-950 {
+    background-color: #0a0a0a !important;
+  }
+
+  .matrix .bg-gray-100,
+  .matrix .dark\:bg-gray-800 {
+    background-color: #0f2a0f !important;
+  }
+
+  .matrix .text-gray-900,
+  .matrix .dark\:text-white,
+  .matrix .text-gray-700,
+  .matrix .dark\:text-gray-300 {
+    color: #00ff41 !important;
+  }
+
+  .matrix .text-gray-500,
+  .matrix .text-gray-600,
+  .matrix .dark\:text-gray-400 {
+    color: #00cc33 !important;
+  }
+
+  .matrix .border-gray-200,
+  .matrix .border-gray-100,
+  .matrix .dark\:border-gray-800,
+  .matrix .dark\:border-gray-700 {
+    border-color: #003300 !important;
+  }
+
+  .matrix .bg-brand-600,
+  .matrix .hover\:bg-brand-700:hover {
+    background-color: #00aa2a !important;
+  }
+
+  .matrix .bg-brand-50,
+  .matrix .dark\:bg-brand-900\/30 {
+    background-color: rgba(0, 255, 65, 0.1) !important;
+  }
+
+  .matrix .text-brand-600,
+  .matrix .text-brand-700,
+  .matrix .dark\:text-brand-400 {
+    color: #00ff41 !important;
+  }
+
+  .matrix input,
+  .matrix select,
+  .matrix textarea {
+    background-color: #0f2a0f !important;
+    border-color: #003300 !important;
+    color: #00ff41 !important;
+  }
+
+  .matrix input::placeholder,
+  .matrix select::placeholder,
+  .matrix textarea::placeholder {
+    color: #006622 !important;
+  }
+
+  .matrix input:focus,
+  .matrix select:focus,
+  .matrix textarea:focus {
+    --tw-ring-color: #00ff41 !important;
+    border-color: #00ff41 !important;
+  }
+
+  .matrix .shadow-lg,
+  .matrix .shadow-xl,
+  .matrix .hover\:shadow-md:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.1) !important;
+  }
+
+  /* ===== Pastel Theme ===== */
+  .pastel body,
+  .pastel {
+    background-color: #fef7ff !important;
+    color: #4a4458 !important;
+  }
+
+  .pastel .bg-white {
+    background-color: #ffffff !important;
+  }
+
+  .pastel .bg-gray-50 {
+    background-color: #fef7ff !important;
+  }
+
+  .pastel .bg-gray-100 {
+    background-color: #f3e8f9 !important;
+  }
+
+  .pastel .text-gray-900 {
+    color: #4a4458 !important;
+  }
+
+  .pastel .text-gray-700 {
+    color: #5c5470 !important;
+  }
+
+  .pastel .text-gray-600 {
+    color: #7c7091 !important;
+  }
+
+  .pastel .text-gray-500 {
+    color: #9b8fb4 !important;
+  }
+
+  .pastel .border-gray-200,
+  .pastel .border-gray-100 {
+    border-color: #e8d5f5 !important;
+  }
+
+  .pastel .bg-brand-600 {
+    background-color: #a78bfa !important;
+  }
+
+  .pastel .hover\:bg-brand-700:hover {
+    background-color: #8b5cf6 !important;
+  }
+
+  .pastel .bg-brand-50 {
+    background-color: #ede9fe !important;
+  }
+
+  .pastel .text-brand-600,
+  .pastel .text-brand-700 {
+    color: #7c3aed !important;
+  }
+
+  .pastel input,
+  .pastel select,
+  .pastel textarea {
+    background-color: #faf5ff !important;
+    border-color: #e8d5f5 !important;
+    color: #4a4458 !important;
+  }
+
+  .pastel input:focus,
+  .pastel select:focus,
+  .pastel textarea:focus {
+    --tw-ring-color: #a78bfa !important;
+    border-color: #a78bfa !important;
+  }
+
+  .pastel .shadow-lg,
+  .pastel .shadow-xl,
+  .pastel .hover\:shadow-md:hover {
+    box-shadow: 0 4px 15px rgba(167, 139, 250, 0.15) !important;
+  }
+
+  /* Pastel sidebar */
+  .pastel aside {
+    background-color: #faf5ff !important;
+    border-color: #e8d5f5 !important;
+  }
+
+  /* Pastel header */
+  .pastel header {
+    background-color: #ffffff !important;
+    border-color: #e8d5f5 !important;
+  }
+
+  /* Matrix sidebar */
+  .matrix aside {
+    background-color: #0d1a0d !important;
+    border-color: #003300 !important;
+  }
+
+  /* Matrix header */
+  .matrix header {
+    background-color: #0d1a0d !important;
+    border-color: #003300 !important;
+  }
+
+  /* Matrix scrollbar */
+  .matrix ::-webkit-scrollbar {
+    width: 8px;
+  }
+  .matrix ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+  .matrix ::-webkit-scrollbar-thumb {
+    background: #003300;
+    border-radius: 4px;
+  }
+}
